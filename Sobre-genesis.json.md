@@ -1,5 +1,3 @@
-Welcome to the DEscrutinio wiki!
-
 Sobre archivo de configuracion "genesis.json"
 
 Se describen algunos de los parametros de configuración.
