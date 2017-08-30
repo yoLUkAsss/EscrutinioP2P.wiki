@@ -34,6 +34,7 @@ Los parametros rpc pertenecientes a la configuración del rpc-server. Utilizamos
 
 ###### Para mas información:
 
-
+Ver [001] y [009].
+En [009] existe un apartado sobre Private Networks.
 
 
