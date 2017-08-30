@@ -30,7 +30,19 @@ geth --rpc --rpcport "8545" --rpcaddr "127.0.0.1" --rpccorsdomain "*" --datadir 
 
 Los parametros rpc pertenecientes a la configuración del rpc-server. Utilizamos "--mine" para comenzar a minar la red.
 
+Si bien con estos pasos hemos iniciado y creado la red, el minado tiene sentido en tanto exista un lugar a recibir la recompensa del minado. Dicho esto es necesario generar una cuenta y asignarnosla como principal. 
 
+#### Cuentas disponibles
+
+```
+geth account list
+```
+Nos indica a traves de direcciones de 64-bit las cuentas que el nodo posee en la carpeta. De estar vacio es necesario generar al menos una cuenta, conocida como etherbase.
+
+```
+geth account new
+```
+Nos solicitara una contraseña (es recomendable guardarla para la posteridad).
 
 ###### Para mas información:
 
