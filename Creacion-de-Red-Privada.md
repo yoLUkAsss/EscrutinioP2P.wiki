@@ -4,12 +4,14 @@
 
 #### Carpeta dedicada
 
-'''
+```
 mkdir FolderName
-'''
+```
 
 #### Creacion de archivo genesis.json
 
-'''
+```
 wget //TODO
-'''
+```
+
+
