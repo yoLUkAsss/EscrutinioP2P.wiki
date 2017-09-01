@@ -16,8 +16,7 @@ El sistema actual del conteo de votos funciona de la siguiente manera:
 * Por ultimo, cuando la autoridad escolar haya asegurado que no hubo algun tipo de fraude. Los registros son llevados al lugar donde se los contara nuevamente junto a los registros de todas las escuelas.
 mostrar ej:
 * [escandalo paso 2017](http://www.eldestapeweb.com/escandalo-las-pruebas-que-muestran-que-el-correo-congelo-el-conteo-n32106)
-*
-[paso 2017](http://www.perfil.com/elecciones2017/paso-2017-manipulacion-o-lentitud.phtmlhttp://www.perfil.com/elecciones2017/paso-2017-manipulacion-o-lentitud.phtml)
+* [paso 2017](http://www.perfil.com/elecciones2017/paso-2017-manipulacion-o-lentitud.phtmlhttp://www.perfil.com/elecciones2017/paso-2017-manipulacion-o-lentitud.phtml)
 
 Problematicas:
 
