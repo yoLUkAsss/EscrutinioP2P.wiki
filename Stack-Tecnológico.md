@@ -1,0 +1,1 @@
+![Stack Tecnológico](https://raw.githubusercontent.com/yoLUkAsss/DEscrutinio/master/docs/StackTecnol%C3%B3gico.png)
