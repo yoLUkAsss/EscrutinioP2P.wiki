@@ -11,3 +11,7 @@
 * Vicepresidente de Mesa
 * Fiscal de Mesa
 
+#### Casos de Uso (primera versión)
+
+![Casos de Uso](https://raw.githubusercontent.com/yoLUkAsss/DEscrutinio/master/docs/CasosDeUso.png)
+
