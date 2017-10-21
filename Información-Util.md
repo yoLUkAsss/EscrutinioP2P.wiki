@@ -42,9 +42,9 @@ Algunos detalles sobre la implementación
 
 ##### Asignación de Roles
 
-Quienes pueden designar roles y a quienes se encuentra definido. Para lograr esto utilizamos un sistema simple de codificación de roles, lo cual se debe a limitiaciones del lenguaje Solidity para la utilización de tipo de datos Enumerativo. 
+Quiénes pueden designar roles y a quiénes se encuentra definido. Para lograr esto utilizamos un sistema simple de codificación de roles, lo cual se debe a limitiaciones del lenguaje Solidity para la utilización de tipo de datos Enumerativo. 
 
-Los codigos son: 
+Los cédigos son: 
 
 * Usuario Regular = 7
 * Autoridad Electoral (de Comicio) = 0
@@ -55,7 +55,7 @@ Los codigos son:
 * Vicepresidente de Mesa = 5
 * Fiscal de Mesa = 6
 
-Estos códigos serán los encargados de mantener la consistencia en las diferentes delegaciones y garantizaran no encontrarnos con usuarios multirroles, asignar roles a usuarios inexistentes, etc.
+Estos códigos serán los encargados de mantener la consistencia en las diferentes delegaciones y garantizarán no encontrarnos con usuarios multirroles, asignar roles a usuarios inexistentes, etc.
 
 ### Funcionalidades de los Contratos
 
@@ -74,12 +74,12 @@ Estos códigos serán los encargados de mantener la consistencia en las diferent
 
 ##### Distrito
 
-* Conocer las "addresses" de las escuelas creadas en la eleccion
-* Validar que la asignacion de los delegados de escuela sean hechas por el delegado de distrito
+* Conocer las "addresses" de las escuelas creadas en la elección
+* Validar que la asignación de los delegados de escuela sean hechas por el delegado de distrito
 
 ##### Escuela
 
-* Conocer las "addresses" de las mesas creadas en la eleccion
+* Conocer las "addresses" de las mesas creadas en la elección
 * Validar que la asignacion de los presidentes de mesa y vicepresidente de escuela sean hechas por el delegado de esa escuela
 
 ##### Mesa
