@@ -59,7 +59,7 @@ Estos códigos serán los encargados de mantener la consistencia en las diferent
 
 ### Funcionalidades de los Contratos
 
-#### Election
+##### Election
 
 * Conocer la "address" del crud de distritos
 * Conocer la "address" del crud de usuarios
@@ -68,21 +68,21 @@ Estos códigos serán los encargados de mantener la consistencia en las diferent
 * Validar que la asignacion de los delegados de distritos y apoderados de partidos, sean hechas por la Autoridad Electoral
 * Validar que la asignacion de fiscales de mesa sean hechas por el Apoderado del partido correspondiente
 
-#### DistritoCRUD
+##### DistritoCRUD
 
 * Conocer las "addresses" de los distritos creados en la eleccion
 
-#### Distrito
+##### Distrito
 
 * Conocer las "addresses" de las escuelas creadas en la eleccion
 * Validar que la asignacion de los delegados de escuela sean hechas por el delegado de distrito
 
-#### Escuela
+##### Escuela
 
 * Conocer las "addresses" de las mesas creadas en la eleccion
 * Validar que la asignacion de los presidentes de mesa y vicepresidente de escuela sean hechas por el delegado de esa escuela
 
-#### Mesa
+##### Mesa
 
 * Conocer los fiscales de mesa, presidente de mesa y vicepresidente de mesa
 * Llevar el conteo de votos de los candidatos
