@@ -56,3 +56,39 @@ Los codigos son:
 * Fiscal de Mesa = 6
 
 Estos códigos serán los encargados de mantener la consistencia en las diferentes delegaciones y garantizaran no encontrarnos con usuarios multirroles, asignar roles a usuarios inexistentes, etc.
+
+### Funcionalidades de los Contratos
+
+#### Election
+
+* Conocer la "address" del crud de distritos
+* Conocer la "address" del crud de usuarios
+* Validar que la creacion de una eleccion sea unica, y tener un Usuario como Autoridad Electoral
+* Validar que la creacion de distritos y escuelas sean hechas por la Autoridad Electoral de la eleccion
+* Validar que la asignacion de los delegados de distritos y apoderados de partidos, sean hechas por la Autoridad Electoral
+* Validar que la asignacion de fiscales de mesa sean hechas por el Apoderado del partido correspondiente
+
+#### DistritoCRUD
+
+* Conocer las "addresses" de los distritos creados en la eleccion
+
+#### Distrito
+
+* Conocer las "addresses" de las escuelas creadas en la eleccion
+* Validar que la asignacion de los delegados de escuela sean hechas por el delegado de distrito
+
+#### Escuela
+
+* Conocer las "addresses" de las mesas creadas en la eleccion
+* Validar que la asignacion de los presidentes de mesa y vicepresidente de escuela sean hechas por el delegado de esa escuela
+
+#### Mesa
+
+* Conocer los fiscales de mesa, presidente de mesa y vicepresidente de mesa
+* Llevar el conteo de votos de los candidatos
+* Validar que el conteo de votos de los candidatos sean realizado por usuarios validos para contar sobre candidatos validos
+* Que se pueda acceder al conteo de los votos validados por el presidente de mesa
+
+
+
+
