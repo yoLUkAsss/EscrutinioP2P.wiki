@@ -44,7 +44,7 @@ Algunos detalles sobre la implementación
 
 Quiénes pueden designar roles y a quiénes se encuentra definido. Para lograr esto utilizamos un sistema simple de codificación de roles, lo cual se debe a limitiaciones del lenguaje Solidity para la utilización de tipo de datos Enumerativo. 
 
-Los cédigos son: 
+Los códigos son: 
 
 * Usuario Regular = 7
 * Autoridad Electoral (de Comicio) = 0
