@@ -43,6 +43,7 @@ sudo apt-get install golang
 ```
 git clone https://github.com/ethereum/go-ethereum
 cd go-ethereum
+git checkout tags/v1.7.3
 make geth
 sudo cp build/bin/geth /usr/local/bin
 ```
