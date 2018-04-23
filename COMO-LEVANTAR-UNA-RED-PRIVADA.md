@@ -68,3 +68,4 @@ eth.sendTransaction({from: eth.accounts[0], to: eth.accounts[1], value: web3.toW
 ```
 miner.setEtherbase(eth.accounts[0])
 ```
+* Tener cuidado al ejecutar miner.start(), por default si no le pasas parametros, el nodo comienza a minar usando todos los procesadores. Se le puede la cantidad que va a utilizar, ej: miner.start(1).
